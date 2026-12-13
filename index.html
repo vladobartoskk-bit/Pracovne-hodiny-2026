@@ -408,8 +408,147 @@ header.appHeader .brandLogo{filter:none!important;object-fit:contain!important;b
 #syncBanner{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9998;background:#0b3a78;color:#fff;border-radius:14px;padding:12px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);max-width:92vw}
 #syncBanner button{border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;background:#fff;color:#0b3a78}
 @media print{#syncModal,#syncBanner{display:none!important}}
-</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet"></head>
-<body><header class="appHeader"><div class="headerBrand"><img class="brandLogo" alt="Logo Vladimír Bartoš" src="data:image/png;base64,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"><div class="brandText"><span id="appTitle" class="brandTitle">Pracovné hodiny</span><span class="brandSubtitle">Evidencia práce a projektov</span></div></div><nav class="topNav"><button class="navTab active" onclick="list()">▱ Projekty</button><button class="navTab" onclick="calendarView()">▦ Kalendár</button><button class="navTab" onclick="statsView()">▥ Štatistiky</button><button class="navTab" onclick="invoiceView()">€ Faktúry</button><button class="navTab" onclick="backupData()">⇩ Export</button><button class="navTab" id="syncBtn" onclick="syncOpen()">☁ Sync</button><button class="navTab" onclick="settingsView()">⚙ Nastavenia</button></nav></header><main id="app"></main>
+
+/* ===== Nový vzhľad: "stavbyvedúci" – tmavý rám, bezpečnostná žltá, prehľadné karty ===== */
+@media screen{
+body.theme2{
+  --t-ink:#16202c;--t-ink2:#2b3a4b;--t-muted:#5d6b7a;--t-line:#d8dde3;--t-line2:#e8ebef;--t-bg:#eceff2;--t-card:#fff;
+  --t-accent:#f2b300;--t-accent-d:#d99f00;--t-accent-ink:#1a1400;--t-blue:#1f5fa8;--t-green:#1e7a46;--t-red:#b42318;
+  --t-head:"Barlow Semi Condensed","Arial Narrow","Segoe UI",Arial,sans-serif;
+  --t-body:"IBM Plex Sans","Segoe UI",system-ui,Arial,sans-serif;
+  background:var(--t-bg)!important;background-image:none!important;color:var(--t-ink)!important;font-family:var(--t-body)!important;
+}
+body.theme2::before,body.theme2::after{display:none!important}
+html:has(body.theme2){background:#eceff2!important}
+body.theme2 h1,body.theme2 h2,body.theme2 h3,body.theme2 .brandTitle{font-family:var(--t-head)!important;letter-spacing:0!important;color:var(--t-ink)!important}
+body.theme2 h2{font-size:24px!important;font-weight:600!important}
+body.theme2 h3{font-size:19px!important;font-weight:600!important}
+
+/* hlavička */
+body.theme2 .appHeader{background:var(--t-ink)!important;box-shadow:none!important;border-bottom:4px solid var(--t-accent)!important;padding:12px 28px!important;min-height:0!important}
+body.theme2 .brandLogo{border:2px solid var(--t-accent)!important;box-shadow:none!important;width:52px!important;height:52px!important}
+body.theme2 .brandTitle{color:#fff!important;font-size:26px!important;font-weight:600!important;line-height:1.1!important;max-width:min(46vw,560px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+body.theme2 .brandSubtitle{color:#9fb0c3!important;text-transform:none!important;letter-spacing:.2px!important;font-size:12.5px!important;font-weight:400!important}
+body.theme2 .topNav{gap:2px!important}
+body.theme2 .navTab{background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important;color:#c3cfdc!important;font-family:var(--t-body)!important;font-weight:500!important;font-size:14px!important;padding:12px 10px!important;letter-spacing:0!important;transform:none!important;position:relative;white-space:nowrap}
+body.theme2 .navTab:hover{color:#fff!important;background:rgba(255,255,255,.06)!important}
+body.theme2 .navTab.active{color:#fff!important;background:transparent!important;box-shadow:inset 0 -4px 0 var(--t-accent)!important}
+
+/* karty a panely */
+body.theme2 .projectsPanel,body.theme2 .summaryPanel,body.theme2 .welcomePanel,body.theme2 .metricCard,body.theme2 .referenceStats,
+body.theme2 .projectInfoPanel,body.theme2 .workLogPanel,body.theme2 .projectTravelPanel,body.theme2 .projectMetric,
+body.theme2 .invoicePanel:not(.printDoc),body.theme2 .statsTableCard,body.theme2 .statsSideCard,body.theme2 .statsKpi,body.theme2 .calendarPanel,
+body.theme2 .invoiceSummary,body.theme2 .statsIntro{
+  background:var(--t-card)!important;background-image:none!important;border:1px solid var(--t-line)!important;border-top:1px solid var(--t-line)!important;border-radius:10px!important;box-shadow:none!important;backdrop-filter:none!important}
+body.theme2 .panelHeading{background:transparent!important;background-image:none!important;border-bottom:1px solid var(--t-line2)!important;border-radius:10px 10px 0 0!important}
+body.theme2 .eyebrow,body.theme2 .statsEyebrow{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;font-weight:500!important;color:var(--t-muted)!important}
+body.theme2 .muted{color:var(--t-muted)!important}
+body.theme2 .countPill{background:var(--t-bg)!important;color:var(--t-ink2)!important;border-radius:4px!important;font-weight:600!important}
+
+/* tlačidlá */
+body.theme2 button{font-family:var(--t-body)!important}
+body.theme2 .primary{background:var(--t-accent)!important;background-image:none!important;color:var(--t-accent-ink)!important;border:1px solid var(--t-accent-d)!important;box-shadow:none!important;border-radius:8px!important;font-weight:600!important}
+body.theme2 .primary:hover{background:#ffc41f!important}
+body.theme2 .light{background:#fff!important;color:var(--t-ink)!important;border:1px solid #c5ccd5!important;box-shadow:none!important;border-radius:8px!important;font-weight:500!important}
+body.theme2 .light:hover{border-color:var(--t-ink)!important;background:#fff!important}
+body.theme2 .invoiceDelete{background:#fff!important;color:var(--t-red)!important;border:1px solid #efc4c0!important;border-radius:8px!important;box-shadow:none!important}
+body.theme2 .invoiceDelete:hover{background:#fdf0ef!important;border-color:var(--t-red)!important}
+
+/* polia */
+body.theme2 input:not([type=checkbox]):not([type=radio]),body.theme2 select,body.theme2 textarea{background:#fff!important;border:1px solid #c5ccd5!important;border-radius:8px!important;box-shadow:none!important;color:var(--t-ink)!important;font-family:var(--t-body)!important}
+body.theme2 input:focus,body.theme2 select:focus,body.theme2 textarea:focus{outline:2px solid var(--t-accent)!important;outline-offset:0!important;border-color:var(--t-ink)!important}
+body.theme2 label{text-transform:none!important;letter-spacing:0!important;color:var(--t-ink2)!important;font-size:13px!important;font-weight:600!important}
+
+/* zoznam projektov */
+body.theme2 .projectCard{background:#fff!important;border:1px solid var(--t-line)!important;border-left:5px solid var(--project-accent,var(--t-ink2))!important;border-radius:10px!important;box-shadow:none!important}
+body.theme2 .projectCard:hover{border-color:var(--t-ink)!important;border-left-color:var(--project-accent,var(--t-ink2))!important;transform:none!important}
+body.theme2 .projectCard h3{font-size:19px!important}
+body.theme2 .projectMark{background:transparent!important;box-shadow:none!important}
+body.theme2 .projectArrow{color:var(--t-muted)!important}
+body.theme2 .projectDates span{background:var(--t-bg)!important;color:var(--t-ink2)!important;border-radius:4px!important;font-weight:500!important;border:0!important}
+body.theme2 .projectDates i{color:var(--t-muted)!important;font-style:normal;font-weight:600}
+body.theme2 .projectCardBottom b{font-family:var(--t-head)!important;font-size:19px!important;font-weight:600!important;font-variant-numeric:tabular-nums}
+body.theme2 .projectCardBottom span{font-variant-numeric:tabular-nums;color:var(--t-ink2)!important}
+body.theme2 .projectYearHeading{background:transparent!important;border:0!important;border-bottom:2px solid var(--t-ink)!important;border-radius:0!important;box-shadow:none!important;color:var(--t-ink)!important}
+body.theme2 .customerTag{background:#fff3cf!important;color:#7a5200!important;border-radius:4px!important;position:static!important;display:inline-block!important;max-width:none!important;width:auto!important;white-space:nowrap!important;margin:0 0 6px!important;padding:2px 8px!important;font-size:11.5px!important;font-weight:600!important}
+
+/* ukazovatele */
+body.theme2 .metricCard{border-top:1px solid var(--t-line)!important}
+body.theme2 .metricIcon{background:var(--t-bg)!important;color:var(--t-ink2)!important;border-radius:6px!important}
+body.theme2 .projectMetric *,body.theme2 .statsKpi *{color:var(--t-ink)!important}
+body.theme2 .metricCard strong,body.theme2 .projectMetric strong,body.theme2 .statsKpi strong,body.theme2 .statsKpi b{font-family:var(--t-head)!important;font-weight:600!important;font-variant-numeric:tabular-nums;color:var(--t-ink)!important}
+body.theme2 .metricCard strong{font-size:34px!important}
+body.theme2 .metricLabel,body.theme2 .metricFoot{color:var(--t-muted)!important}
+body.theme2 .referenceEarnings{background:var(--t-ink)!important;background-image:none!important;border:0!important;border-bottom:4px solid var(--t-accent)!important;border-radius:10px!important;box-shadow:none!important;color:#fff!important}
+body.theme2 .referenceEarnings span,body.theme2 .referenceEarnings b{color:#c3cfdc!important}
+body.theme2 .referenceEarnings strong{color:var(--t-accent)!important;font-family:var(--t-head)!important;font-size:32px!important;font-weight:600!important;white-space:nowrap}
+
+/* detail projektu */
+body.theme2 .projectPageTop{background:var(--t-ink)!important;background-image:none!important;border:0!important;border-bottom:4px solid var(--t-accent)!important;border-radius:10px!important;box-shadow:none!important;color:#fff!important}
+body.theme2 .projectPageTop h1,body.theme2 .projectPageTop h2{color:#fff!important;font-size:30px!important;font-weight:600!important}
+body.theme2 .projectPageTop .eyebrow{color:#9fb0c3!important}
+body.theme2 .backLink{background:rgba(255,255,255,.1)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important;box-shadow:none!important;border-radius:8px!important}
+body.theme2 .startTag,body.theme2 .endTag{background:rgba(255,255,255,.12)!important;color:#fff!important;border-radius:4px!important;font-weight:500!important}
+body.theme2 .projectCustomerRow label{color:#c3cfdc!important}
+body.theme2 .dateBadge{background:var(--t-bg)!important;color:var(--t-ink2)!important;border-radius:4px!important;border:0!important}
+body.theme2 .project-start .dateBadge{background:#e3f1e8!important;color:var(--t-green)!important}
+body.theme2 .project-end .dateBadge{background:#e4edf8!important;color:var(--t-blue)!important}
+
+/* tabuľky */
+body.theme2 table{font-variant-numeric:tabular-nums}
+body.theme2 th{background:#f4f6f8!important;color:var(--t-muted)!important;text-transform:none!important;letter-spacing:0!important;font-size:12.5px!important;font-weight:600!important;border-bottom:1px solid var(--t-line)!important}
+body.theme2 td{border-bottom:1px solid var(--t-line2)!important}
+body.theme2 .tableWrap,body.theme2 .statsTableWrap{border:1px solid var(--t-line)!important;border-radius:8px!important;box-shadow:none!important;background:#fff!important}
+body.theme2 tr.sun,body.theme2 .sun{background:#fdf2f1!important}
+body.theme2 .hour input{font-family:var(--t-head)!important;font-size:17px!important;font-weight:600!important}
+
+/* faktúry – vyhotovenie */
+body.theme2 .invoiceIntro{background:var(--t-ink)!important;background-image:none!important;border:0!important;border-bottom:4px solid var(--t-accent)!important;border-radius:10px!important;box-shadow:none!important}
+body.theme2 .invoiceIntro h2{color:#fff!important}
+body.theme2 .invoiceIntro .eyebrow{color:#9fb0c3!important}
+body.theme2 .invoiceIntro p{color:#c3cfdc!important}
+body.theme2 .invoiceSummary{background:#fff8e1!important;border-color:#f0dca0!important}
+body.theme2 .invSumRow span{background:#fff!important;border:1px solid var(--t-line)!important;border-radius:6px!important}
+body.theme2 .invSumRow .invSumTotal{background:var(--t-ink)!important;color:#fff!important;border-color:var(--t-ink)!important}
+body.theme2 .invoiceGrand{border-top:2px solid var(--t-ink)!important}
+body.theme2 .invoiceGrand b{font-family:var(--t-head)!important;font-size:28px!important;font-weight:600!important}
+body.theme2 .deadlineWarn{border-radius:8px!important}
+
+/* štatistiky a kalendár */
+body.theme2 .statsKpi{border-top:1px solid var(--t-line)!important}
+body.theme2 .statsBar{border-radius:3px!important}
+body.theme2 .calendarDay{border-radius:6px!important;box-shadow:none!important;border:1px solid var(--t-line2)!important}
+body.theme2 .calendarToday{outline:2px solid var(--t-accent)!important}
+body.theme2 .calendarArrow{background:#fff!important;border:1px solid #c5ccd5!important;border-radius:8px!important;box-shadow:none!important;color:var(--t-ink)!important}
+
+
+/* štatistiky – doladenie */
+body.theme2 .statsPage{background:transparent!important;box-shadow:none!important;border:0!important;padding:0!important}
+body.theme2 .statsIntro{padding:18px 22px!important}
+body.theme2 .statsShare,body.theme2 .statsCount{background:var(--t-bg)!important;color:var(--t-ink2)!important;border-radius:4px!important}
+body.theme2 .statsMoney,body.theme2 .statsProjectName,body.theme2 .statsTable td,body.theme2 .statsKpi,body.theme2 .statsDonut *{color:var(--t-ink)!important}
+body.theme2 .invoicePanel h3{margin:20px 0 10px!important}
+body.theme2 .invoicePanel>h3:first-child{margin-top:0!important}
+
+body.theme2 .calendarToolbar{background:transparent!important;background-image:none!important;border-bottom:1px solid var(--t-line2)!important}
+body.theme2 .calendarToolbar h2,body.theme2 .calendarToolbar h3{color:var(--t-ink)!important}
+body.theme2 .invoiceTable{border-collapse:collapse}
+body.theme2 .invoiceTable td{font-size:15px!important;color:var(--t-ink)!important}
+/* mobil */
+@media (max-width:760px){
+  body.theme2 .appHeader{padding:10px 14px!important;flex-wrap:wrap}
+  body.theme2 .brandTitle{font-size:22px!important}
+  body.theme2 .topNav{width:100%;overflow-x:auto;flex-wrap:nowrap!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-top:4px}
+  body.theme2 .topNav::-webkit-scrollbar{display:none}
+  body.theme2 .navTab{white-space:nowrap;flex:0 0 auto;padding:10px 11px!important}
+  body.theme2 .metricCard strong{font-size:28px!important}
+  body.theme2 .invoiceIntro{flex-direction:column!important;align-items:flex-start!important}
+  body.theme2 .invoicePanel:not(.printDoc){overflow-x:auto}
+  body.theme2 .invoiceTable{min-width:620px}
+}
+}
+</style><link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet"></head>
+<body><header class="appHeader"><div class="headerBrand"><img class="brandLogo" alt="Logo Vladimír Bartoš" src="data:image/png;base64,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"><div class="brandText"><span id="appTitle" class="brandTitle">Pracovné hodiny</span><span class="brandSubtitle">Evidencia práce a projektov</span></div></div><nav class="topNav"><button class="navTab active" onclick="list()">▱ Projekty</button><button class="navTab" onclick="calendarView()">▦ Kalendár</button><button class="navTab" onclick="statsView()">▥ Štatistiky</button><button class="navTab" onclick="invoiceView()">€ Faktúry</button><button class="navTab" onclick="backupData()">⇩ Export</button><button class="navTab" id="syncBtn" onclick="syncOpen()">☁ Sync</button><button class="navTab" onclick="settingsView()">⚙ Nastavenia</button><button class="navTab" id="themeBtn" onclick="toggleTheme()" title="Prepnúť vzhľad">▨ Vzhľad</button></nav></header><main id="app"></main>
 <script>
 const K="ph_demo";let ps=JSON.parse(localStorage.getItem(K)||"[]"),cur=-1;
 const fmt=n=>Number(n||0).toLocaleString("sk-SK",{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -458,7 +597,7 @@ app.innerHTML=`<div class="dashboard"><section class="welcomePanel"><div><div cl
 const p=document.querySelector("#p");if(!ps.length){p.innerHTML='<div class="emptyState"><div>▤</div><b>Zatiaľ tu nemáš žiadny projekt</b><span>Pridaj prvý projekt a začni evidovať odpracované hodiny.</span><button class="primary" onclick="newP()">＋ Pridať projekt</button></div>';return}
 let shownYear="";ordered.forEach(({x,i})=>{const groupYear=x.start.slice(0,4);if(groupYear!==shownYear){shownYear=groupYear;p.innerHTML+=`<div class="projectYearHeading"><span>📅 Projekty – rok ${groupYear}</span><small>${ordered.filter(o=>o.x.start.slice(0,4)===groupYear).length} projektov</small></div>`}let h=x.days.filter(d=>d.date.startsWith(groupYear)).reduce((a,d)=>a+(+d.hours||0),0);p.innerHTML+=`<article class="projectCard" style="--project-accent:${countryAccent(x.country||x.name)}" onclick="openP(${i})"><div class="projectCardTop"><span class="projectMark">${flagFor(x.country||x.name)}</span><span class="projectArrow">↗</span></div>${/SL-Elektromobile/i.test(x.invoiceCustomer||"")?'<span class="customerTag">SL-Elektromobile</span>':""}<h3>${esc(x.name)}</h3><div class="projectDates"><span><i>OD</i>${sd(x.start)}</span><span><i>DO</i>${sd(x.end)}</span></div><div class="projectCardBottom"><b>${fmt(h)} h</b><span>${fmt(h*x.rate)} €</span></div></article>`});
 }
-function header(t){document.querySelector("#appTitle").textContent=t;document.querySelectorAll(".navTab").forEach((b,i)=>b.classList.toggle("active",i===(t==="Kalendár"?1:t==="Štatistiky"?2:t==="Faktúry"?3:t==="Nastavenia"?5:0)))}
+function header(t){document.querySelector("#appTitle").textContent=t;document.querySelectorAll(".navTab").forEach((b,i)=>b.classList.toggle("active",i===(t==="Kalendár"?1:t==="Štatistiky"?2:t==="Faktúry"?3:t==="Nastavenia"?6:0)))}
 function backupData(){const data={version:3,app:"Pracovné hodiny",savedAt:new Date().toISOString(),projects:ps,travelTrips,invoices};const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="Pracovne_hodiny_zaloha.json";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function restoreData(event){const file=event.target.files&&event.target.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const data=JSON.parse(reader.result);if(!data||!Array.isArray(data.projects))throw new Error("bad");if(!confirm("Obnoviť uložené údaje? Aktuálne údaje sa nahradia zálohou."))return;ps=data.projects;travelTrips=Array.isArray(data.travelTrips)?data.travelTrips:[];invoices=Array.isArray(data.invoices)?data.invoices:[];save();saveTravel();saveInvoices();list();alert("Údaje boli obnovené.")}catch(e){alert("Tento súbor nie je platná záloha aplikácie.")}event.target.value=""};reader.readAsText(file)}
 
@@ -773,4 +912,7 @@ const B="https://www.gstatic.com/firebasejs/10.12.2/";
 })();
 })();
 
+</script><script>
+(function(){document.body.classList.toggle("theme2",localStorage.getItem("ph_theme")!=="old")})();
+function toggleTheme(){const on=!document.body.classList.contains("theme2");document.body.classList.toggle("theme2",on);localStorage.setItem("ph_theme",on?"new":"old")}
 </script></body></html>
