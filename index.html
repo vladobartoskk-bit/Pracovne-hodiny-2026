@@ -600,9 +600,134 @@ body.theme2 .travelSegment{background:var(--t-card2)!important;border:1px solid 
 body.theme2 .travelSegment *{color:var(--t-ink2)}
 body.theme2 .backupBar{background:var(--t-card2)!important;border-top:1px solid var(--t-line2)!important;color:var(--t-ink2)!important}
 body.theme2 .backupBar *{color:var(--t-ink2)}
-body.theme2 .referenceDonut>div,body.theme2 .statsDonutArea>div,body.theme2 .statsDonut>div{background:var(--t-card)!important}
+body.theme2 .referenceDonut>div,body.theme2 .statsDonut>div{background:var(--t-card)!important}
 body.theme2 .referenceDonut b,body.theme2 .referenceDonut small,body.theme2 .statsDonut b,body.theme2 .statsDonut small,body.theme2 .statsDonut span{color:var(--t-ink)!important}
 body.theme2 .referenceLegend,body.theme2 .referenceLegend *{border-color:var(--t-line2)!important;color:var(--t-ink)!important}
+
+
+/* logo – vždy okrúhle */
+body.theme2 .brandLogo{width:48px!important;height:48px!important;min-width:48px!important;max-width:48px!important;flex:0 0 48px!important;aspect-ratio:1/1!important;border-radius:50%!important;object-fit:cover!important;display:block!important}
+
+/* úvodná stránka: širší zoznam projektov v dvoch stĺpcoch, ukazovatele vpravo */
+@media (min-width:1100px){
+  body.theme2 .dashboard{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important;gap:20px!important}
+  body.theme2 .dashboard>.metricGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  body.theme2 .dashboard .projectGrid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))!important;gap:12px!important;align-items:stretch!important;padding:14px 16px!important}
+  body.theme2 .dashboard .projectGrid>.projectYearHeading,body.theme2 .dashboard .projectGrid>:not(.projectCard){grid-column:1/-1}
+  body.theme2 .dashboard>.workspace>.summaryPanel{min-height:0!important}
+}
+@media (min-width:1100px) and (max-width:1500px){
+  body.theme2 .dashboard>.workspace>.summaryPanel{grid-template-columns:1fr!important}
+}
+
+
+/* karta projektu – prehľadné rozloženie */
+body.theme2 .projectCard{display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;grid-template-areas:"mark title" "dates dates" "bottom bottom"!important;gap:8px 12px!important;align-items:center!important;padding:14px 16px!important;min-height:0!important}
+body.theme2 .projectCard .projectCardTop{grid-area:mark!important;display:block!important;margin:0!important}
+body.theme2 .projectCard .projectArrow{display:none!important}
+body.theme2 .projectCard h3{grid-area:title!important;margin:0!important;line-height:1.2!important;overflow-wrap:anywhere}
+body.theme2 .projectCard .projectDates{grid-area:dates!important;display:flex!important;flex-wrap:wrap!important;gap:6px!important;margin:0!important}
+body.theme2 .projectCard .projectCardBottom{grid-area:bottom!important;display:flex!important;align-items:baseline!important;gap:10px!important;margin:0!important;padding-right:0!important}
+body.theme2 .projectCard .customerTag{right:14px!important;bottom:14px!important}
+
+/* súhrn vpravo: graf, legenda a zárobok pod sebou */
+@media (min-width:1100px){
+  body.theme2 .dashboard>.workspace>.summaryPanel{grid-template-columns:1fr!important;grid-template-rows:auto auto auto!important;padding-bottom:16px!important}
+  body.theme2 .summaryPanel>.panelHeading{grid-column:1!important;grid-row:1!important}
+  body.theme2 .summaryPanel>.referenceStats{grid-column:1!important;grid-row:2!important;margin:14px 16px 12px!important;display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:20px!important}
+  body.theme2 .summaryPanel>.referenceStats .referenceLegend{flex:1 1 auto!important;min-width:0!important}
+  body.theme2 .summaryPanel>.referenceEarnings{grid-column:1!important;grid-row:3!important;margin:0 16px!important;min-height:0!important;padding:16px 20px!important;display:grid!important;grid-template-columns:auto 1fr auto!important;align-items:center!important;gap:0 14px!important}
+  body.theme2 .summaryPanel>.referenceEarnings strong{font-size:30px!important}
+}
+
+
+/* ===== Štýl "Farebný": živé farby, prechody a farebné dlaždice ===== */
+body.theme2.color{
+  --t-bg:#eaf1fc;--t-card:#fff;--t-card2:#f5f8ff;--t-line:#d9e4f4;--t-line2:#e8eff9;--t-ink:#12254a;--t-ink2:#2a4170;--t-muted:#62779a;
+  --t-field:#fff;--t-field-b:#c3d2ea;--t-chip:#e6effd;--t-th:#eff5ff;
+  --t-head:linear-gradient(100deg,#0a3a8c 0%,#2e5bd9 58%,#7a4fd9 100%);--t-hero:linear-gradient(120deg,#0a3a8c 0%,#3560dd 60%,#7d50da 100%);
+  --t-accent:#2f6df6;--t-accent-d:#2559d6;--t-accent-ink:#fff;--t-navacc:#ffd34d;--t-heroline:#ffd34d;
+  --t-green:#15803d;--t-blue:#1d4ed8;--t-red:#c42b1c;
+  --t-shadow:0 4px 18px rgba(30,64,140,.09);
+  background:linear-gradient(160deg,#e6f0ff 0%,#efeaff 48%,#e4f8ef 100%) fixed!important;
+}
+html:has(body.theme2.color){background:#e9f1fc!important}
+body.theme2.color .appHeader{border-bottom:0!important;box-shadow:0 4px 20px rgba(20,50,130,.25)!important;padding:12px 28px!important}
+body.theme2.color .brandSubtitle{color:#cfe0ff!important}
+body.theme2.color .brandLogo{border:3px solid #ffd34d!important;box-shadow:0 2px 10px rgba(0,0,0,.25)!important}
+body.theme2.color .navTab{color:#dbe7ff!important;border-radius:999px!important;padding:9px 13px!important;margin:6px 1px!important}
+body.theme2.color .navTab:hover{background:rgba(255,255,255,.14)!important;color:#fff!important}
+body.theme2.color .navTab.active{background:rgba(255,255,255,.2)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)!important;color:#fff!important}
+body.theme2.color .navTab.active .ni{color:#ffd34d}
+body.theme2.color h1,body.theme2.color h2,body.theme2.color h3{color:#0f2a5c!important}
+body.theme2.color .projectPageTop h1,body.theme2.color .projectPageTop h2,body.theme2.color .invoiceIntro h2{color:#fff!important}
+
+/* panely a karty */
+body.theme2.color .projectsPanel,body.theme2.color .summaryPanel,body.theme2.color .workLogPanel,body.theme2.color .projectInfoPanel,body.theme2.color .projectTravelPanel,
+body.theme2.color .invoicePanel:not(.printDoc),body.theme2.color .statsTableCard,body.theme2.color .statsSideCard,body.theme2.color .calendarPanel,body.theme2.color .statsIntro,body.theme2.color .referenceStats{
+  border-radius:16px!important;border:1px solid var(--t-line)!important;box-shadow:var(--t-shadow)!important;background:rgba(255,255,255,.92)!important}
+body.theme2.color .projectsPanel>.panelHeading,body.theme2.color .summaryPanel>.panelHeading,body.theme2.color .calendarToolbar{background:linear-gradient(100deg,#dfeaff,#ece6ff)!important;border-bottom:1px solid #d3e0f5!important}
+body.theme2.color .projectsPanel>.panelHeading h2,body.theme2.color .summaryPanel>.panelHeading h2{color:#0a2d6e!important}
+body.theme2.color .eyebrow,body.theme2.color .statsEyebrow{color:#6a7fa3!important}
+body.theme2.color .projectYearHeading{border-bottom:2px solid #2f6df6!important;color:#0f2a5c!important}
+
+/* tlačidlá */
+body.theme2.color .primary{background:linear-gradient(135deg,#2f6df6,#6c4ee6)!important;color:#fff!important;border:0!important;box-shadow:0 6px 16px rgba(60,80,220,.28)!important}
+body.theme2.color .primary:hover{filter:brightness(1.07)}
+body.theme2.color .light{border-color:#bccce6!important;color:#1b3a73!important}
+body.theme2.color .light:hover{background:#eef4ff!important;border-color:#2f6df6!important}
+body.theme2.color input:focus,body.theme2.color select:focus,body.theme2.color textarea:focus{outline:2px solid #2f6df6!important;border-color:#2f6df6!important}
+
+/* projekty */
+body.theme2.color .projectCard{border-radius:14px!important;border:1px solid #dbe6f6!important;border-left:6px solid var(--project-accent,#2f6df6)!important;background:#fff!important;box-shadow:0 3px 12px rgba(30,64,140,.07)!important}
+body.theme2.color .projectCard:hover{background:#f7faff!important;border-color:#9fb8e6!important;border-left-color:var(--project-accent,#2f6df6)!important;box-shadow:0 8px 22px rgba(30,64,140,.14)!important}
+body.theme2.color .projectCard h3{color:#0f2a5c!important}
+body.theme2.color .projectDates span{border-radius:8px!important;font-weight:600!important}
+body.theme2.color .projectDates span:nth-child(1){background:#e3edff!important;color:#1d4ed8!important}
+body.theme2.color .projectDates span:nth-child(2){background:#dff6e8!important;color:#157347!important}
+body.theme2.color .projectDates i{color:inherit!important;opacity:.75}
+body.theme2.color .projectCardBottom b{color:#0f2a5c!important}
+body.theme2.color .projectCardBottom span{color:#2a4170!important;font-weight:600}
+body.theme2.color .projectMark{filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+body.theme2.color .customerTag{background:#ffe9b8!important;color:#8a4b00!important;border-radius:999px!important}
+body.theme2.color .countPill{background:#dfe9fb!important;color:#1d3b78!important;border-radius:999px!important}
+
+/* farebné ukazovatele */
+body.theme2.color .metricCard,body.theme2.color .projectMetric{border-radius:16px!important;border:1px solid transparent!important;border-top:4px solid var(--tile,#2f6df6)!important;background:var(--tile-bg,#fff)!important;box-shadow:0 4px 16px rgba(30,64,140,.09)!important}
+body.theme2.color .metricCard:has([data-ic="clock"]){--tile:#2f6df6;--tile-bg:linear-gradient(150deg,#e4eeff,#f6f9ff);--tile-ink:#173a8f;--tile-chip:#c8dbff}
+body.theme2.color .metricCard:has([data-ic="coffee"]){--tile:#f59e0b;--tile-bg:linear-gradient(150deg,#fff1cf,#fffaf0);--tile-ink:#7a4600;--tile-chip:#ffdf9b}
+body.theme2.color .metricCard:has([data-ic="home"]){--tile:#16a36a;--tile-bg:linear-gradient(150deg,#d9f6e6,#f2fcf7);--tile-ink:#0d5a37;--tile-chip:#b7ecd1}
+body.theme2.color .metricCard:has([data-ic="plane"]){--tile:#7c4dff;--tile-bg:linear-gradient(150deg,#ebe4ff,#f7f4ff);--tile-ink:#3b229a;--tile-chip:#d6c9ff}
+body.theme2.color .metricCard .metricIcon{background:var(--tile-chip,#e6effd)!important;color:var(--tile-ink,#173a8f)!important}
+body.theme2.color .metricCard strong{color:var(--tile-ink,#12254a)!important}
+body.theme2.color .metricLabel,body.theme2.color .metricCard>span:not(.metricIcon){color:var(--tile-ink,#12254a)!important}
+body.theme2.color .metricFoot{color:var(--tile-ink,#62779a)!important;opacity:.75}
+body.theme2.color .projectMetric:nth-child(1){--tile:#2f6df6;--tile-bg:linear-gradient(150deg,#e4eeff,#f6f9ff)}
+body.theme2.color .projectMetric:nth-child(2){--tile:#16a36a;--tile-bg:linear-gradient(150deg,#d9f6e6,#f2fcf7)}
+body.theme2.color .projectMetric:nth-child(3){--tile:#7c4dff;--tile-bg:linear-gradient(150deg,#ebe4ff,#f7f4ff)}
+body.theme2.color .projectMetric:nth-child(4){--tile:#f59e0b;--tile-bg:linear-gradient(150deg,#fff1cf,#fffaf0)}
+body.theme2.color .referenceEarnings{background:linear-gradient(135deg,#0e9f6e 0%,#14b8a6 100%)!important;border:0!important;border-radius:14px!important;box-shadow:0 8px 22px rgba(14,159,110,.3)!important}
+body.theme2.color .referenceEarnings strong{color:#fff!important}
+body.theme2.color .referenceEarnings b{color:#d6fff0!important}
+body.theme2.color .referenceEarnings span{background-color:#d6fff0!important}
+
+/* hlavičky detailov a faktúr */
+body.theme2.color .projectPageTop,body.theme2.color .invoiceIntro{border-bottom:0!important;border-radius:16px!important;box-shadow:0 10px 26px rgba(40,70,190,.28)!important}
+body.theme2.color .projectPageTop .eyebrow,body.theme2.color .invoiceIntro .eyebrow{color:#cfe0ff!important}
+body.theme2.color .startTag{background:rgba(52,211,153,.25)!important;color:#d7fff0!important}
+body.theme2.color .endTag{background:rgba(96,165,250,.28)!important;color:#e0eeff!important}
+
+
+body.theme2.color .projectPageTop,body.theme2.color .invoiceIntro{background-color:#2e5bd9!important;background-image:var(--t-hero)!important}
+/* tabuľky a ostatné */
+body.theme2.color table:not(.refTable) th{background:#eaf1ff!important;color:#4a6290!important}
+body.theme2.color .invoiceSummary{background:linear-gradient(120deg,#fff6dc,#fffbee)!important;border-color:#f0dca0!important}
+body.theme2.color .invSumRow .invSumTotal{background:linear-gradient(135deg,#2f6df6,#6c4ee6)!important;border-color:transparent!important}
+body.theme2.color .calendarDay.homeFreeDay{background:#dff6e8!important}
+body.theme2.color .calendarDay.projectFreeDay{background:#fff0d0!important}
+body.theme2.color .calendarDay.sunday{background:#fde6e3!important}
+body.theme2.color .calendarDay.workedDay,body.theme2.color .calendarDay.worked{background:#eaf1ff!important}
+body.theme2.color .refInvoice{box-shadow:0 8px 28px rgba(30,64,140,.2)!important}
 
 /* okná: synchronizácia a vzhľad */
 body.theme2 #syncModal .syncBox,body.theme2 #themeModal .syncBox{background:var(--t-card)!important;color:var(--t-ink)!important;border:1px solid var(--t-line)!important;border-radius:12px!important}
@@ -1000,19 +1125,20 @@ const B="https://www.gstatic.com/firebasejs/10.12.2/";
 
 </script><script>
 (function(){
-const mode=()=>{const v=localStorage.getItem("ph_theme");if(v==="old")return"old";if(v==="dark")return"dark";if(v==="light"||v==="new")return"light";return(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"};
+const mode=()=>{const v=localStorage.getItem("ph_theme");if(v==="old")return"old";if(v==="dark")return"dark";if(v==="light"||v==="new")return"light";return"color"};
 const accent=()=>{const a=localStorage.getItem("ph_accent");return["yellow","blue","green","graphite"].includes(a)?a:"yellow"};
-window.applyTheme=function(){const m=mode();document.body.classList.toggle("theme2",m!=="old");document.body.classList.toggle("dark",m==="dark");document.body.setAttribute("data-accent",accent())};
+window.applyTheme=function(){const m=mode();document.body.classList.toggle("theme2",m!=="old");document.body.classList.toggle("dark",m==="dark");document.body.classList.toggle("color",m==="color");document.body.setAttribute("data-accent",accent())};
 window.themeOpen=function(){
   const old=document.getElementById("themeModal");if(old)old.remove();
   const o=document.createElement("div");o.id="themeModal";
   const m=mode(),a=accent();
-  const modes=[["light","Svetlý"],["dark","Tmavý"],["old","Pôvodný"]],acc=[["yellow","Žltá","#f2b300"],["blue","Modrá","#2563eb"],["green","Zelená","#15803d"],["graphite","Grafit","#1f2937"]];
-  o.innerHTML='<div class="syncBox"><h3>Vzhľad aplikácie</h3><div class="tmLabel">Režim</div><div class="tmRow" id="tmMode">'+modes.map(x=>'<button type="button" data-v="'+x[0]+'" class="'+(m===x[0]?"on":"")+'">'+x[1]+'</button>').join("")+'</div><div class="tmLabel">Farba zvýraznenia</div><div class="tmRow" id="tmAcc">'+acc.map(x=>'<button type="button" data-v="'+x[0]+'" class="'+(a===x[0]?"on":"")+'"><span class="tmDot" style="background:'+x[2]+'"></span>'+x[1]+'</button>').join("")+'</div><div class="actions"><button class="primary" type="button" id="tmClose">Hotovo</button></div></div>';
+  const modes=[["color","Farebný"],["light","Svetlý"],["dark","Tmavý"],["old","Pôvodný"]],acc=[["yellow","Žltá","#f2b300"],["blue","Modrá","#2563eb"],["green","Zelená","#15803d"],["graphite","Grafit","#1f2937"]];
+  o.innerHTML='<div class="syncBox"><h3>Vzhľad aplikácie</h3><div class="tmLabel">Režim</div><div class="tmRow" id="tmMode">'+modes.map(x=>'<button type="button" data-v="'+x[0]+'" class="'+(m===x[0]?"on":"")+'">'+x[1]+'</button>').join("")+'</div><div id="tmAccWrap"><div class="tmLabel">Farba zvýraznenia (pre Svetlý a Tmavý)</div><div class="tmRow" id="tmAcc">'+acc.map(x=>'<button type="button" data-v="'+x[0]+'" class="'+(a===x[0]?"on":"")+'"><span class="tmDot" style="background:'+x[2]+'"></span>'+x[1]+'</button>').join("")+'</div></div><div class="actions"><button class="primary" type="button" id="tmClose">Hotovo</button></div></div>';
   o.addEventListener("click",e=>{if(e.target===o)o.remove()});
   document.body.appendChild(o);
   o.querySelector("#tmClose").onclick=()=>o.remove();
-  o.querySelectorAll("#tmMode button").forEach(b=>b.onclick=()=>{localStorage.setItem("ph_theme",b.dataset.v);applyTheme();o.querySelectorAll("#tmMode button").forEach(x=>x.classList.toggle("on",x===b))});
+  const sh=()=>{const w=o.querySelector("#tmAccWrap");if(w){const mm=localStorage.getItem("ph_theme")||"color";w.style.display=(mm==="light"||mm==="dark"||mm==="new")?"":"none"}};sh();
+  o.querySelectorAll("#tmMode button").forEach(b=>b.onclick=()=>{localStorage.setItem("ph_theme",b.dataset.v);applyTheme();sh();o.querySelectorAll("#tmMode button").forEach(x=>x.classList.toggle("on",x===b))});
   o.querySelectorAll("#tmAcc button").forEach(b=>b.onclick=()=>{localStorage.setItem("ph_accent",b.dataset.v);applyTheme();o.querySelectorAll("#tmAcc button").forEach(x=>x.classList.toggle("on",x===b))});
 };
 applyTheme();
